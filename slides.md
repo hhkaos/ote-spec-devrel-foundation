@@ -1,0 +1,999 @@
+---
+theme: default
+title: 'OpenTechEvents Specification'
+info: |
+  OpenTechEvents Specification — DevRel Foundation Community Touchpoints.
+  The events exist. The people exist. They don't find each other.
+highlighter: shiki
+lineNumbers: false
+drawings:
+  persist: false
+transition: fade
+mdc: true
+layout: none
+fonts:
+  sans: Inter
+  mono: JetBrains Mono
+---
+
+<div class="ote-cover">
+<div class="ote-cover-left">
+<div class="ote-cover-chips">
+<span class="ote-badge">OTE</span>
+<span class="ote-draft">Open specification · Draft 0.x</span>
+</div>
+<h1 class="ote-wordmark"><span class="hl">O</span>pen<span class="hl">T</span>ech<span class="hl">E</span>vents<span class="ote-spec-word">Specification</span></h1>
+<p class="ote-tagline">The events exist.<br>The people exist.<br>They don't find each other.</p>
+<p class="ote-byline">Raúl Jiménez · Developer Relations Lead, Esri · Community Builders<br>DevRel Foundation · Community Touchpoints</p>
+</div>
+<div class="ote-cover-right">
+<div class="ote-panel">
+<div class="ote-panel-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="ote-panel-name">events.json</span></div>
+<pre class="ote-panel-code"><span class="p">{</span>
+  <span class="k">"specVersion"</span><span class="p">:</span> <span class="v">"0.6.0"</span><span class="p">,</span>
+  <span class="k">"name"</span><span class="p">:</span> <span class="v">"PyAlmería — Intro to async/await"</span><span class="p">,</span>
+  <span class="k">"startDate"</span><span class="p">:</span> <span class="v">"2027-03-18T18:30"</span><span class="p">,</span>
+  <span class="k">"timezone"</span><span class="p">:</span> <span class="v">"Europe/Madrid"</span><span class="p">,</span>
+  <span class="k">"attendanceMode"</span><span class="p">:</span> <span class="v">"hybrid"</span><span class="p">,</span>
+  <span class="k">"tags"</span><span class="p">:</span> <span class="p">[</span><span class="v">"python"</span><span class="p">,</span> <span class="v">"async"</span><span class="p">],</span>
+  <span class="k">"languages"</span><span class="p">:</span> <span class="p">[</span><span class="v">"es"</span><span class="p">],</span>
+  <span class="k">"cfp"</span><span class="p">:</span> <span class="p">{</span> <span class="k">"closesAt"</span><span class="p">:</span> <span class="v">"2027-02-12"</span> <span class="p">},</span>
+  <span class="k">"license"</span><span class="p">:</span> <span class="v">"CC-BY-4.0"</span>
+<span class="p">}</span></pre>
+</div>
+<p class="ote-panel-caption">opentechevents.org</p>
+</div>
+</div>
+
+<style>
+.ote-cover {
+position: absolute; inset: 0;
+display: grid; grid-template-columns: 1.08fr 1fr; gap: 2.6rem;
+align-items: center; padding: 0 3rem;
+background: radial-gradient(70rem 34rem at 2% -8%, var(--ote-accent-soft) 0%, rgba(234,240,254,0) 62%), var(--ote-bg);
+}
+.ote-cover::before {
+content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+background: var(--ote-accent);
+}
+.ote-cover-chips { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.8rem; }
+.ote-cover .ote-badge { width: 42px; height: 42px; font-size: 13px; }
+.ote-wordmark {
+font-size: 3.3rem; line-height: 1.04; font-weight: 800;
+letter-spacing: -0.035em; color: var(--ote-ink); margin: 0;
+}
+.ote-wordmark .hl { color: var(--ote-accent); }
+.ote-spec-word { display: block; font-weight: 300; color: var(--ote-ink-soft); }
+.ote-tagline {
+margin-top: 1.4rem; font-size: 1.42rem; font-weight: 500;
+color: var(--ote-ink); max-width: 34ch; line-height: 1.34;
+border-left: 3px solid var(--ote-accent); padding-left: .8rem;
+}
+.ote-byline { margin-top: 2.2rem; font-size: .76rem; color: var(--ote-ink-faint); line-height: 1.65; }
+.ote-panel {
+background: var(--ote-bg-dark); border-radius: var(--ote-radius);
+box-shadow: 0 24px 60px -24px rgba(16,19,26,.45); overflow: hidden;
+}
+.ote-panel-bar {
+display: flex; align-items: center; gap: .4rem;
+padding: .55rem .85rem; border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.ote-panel-bar .dot { width: 8px; height: 8px; border-radius: 50%; background: #3a4154; }
+.ote-panel-name {
+margin-left: .55rem; font-family: var(--slidev-code-font-family, ui-monospace, monospace);
+font-size: .7rem; color: #8b93a5;
+}
+.ote-panel-code {
+margin: 0; padding: .95rem 1rem;
+font-family: var(--slidev-code-font-family, ui-monospace, monospace);
+font-size: .62rem; line-height: 1.8; color: #c9d1e1;
+white-space: pre; overflow: hidden;
+}
+.ote-panel-code .k { color: #8fb0fb; }
+.ote-panel-code .v { color: #6fd3a3; }
+.ote-panel-code .p { color: #6f7787; }
+.ote-panel-caption { margin-top: .85rem; text-align: center; font-size: .7rem; color: var(--ote-ink-faint); }
+</style>
+
+<!--
+TIMING TARGET: 12 minutes of content. Slides marked [CUT] can be dropped live if short on time.
+
+Opening line, do not read the slide:
+"Somewhere right now a community is running exactly the event one of you
+would have gone to, and you will never hear about it. Not because anyone
+hid it — everybody published, everybody searched. I want to talk about why
+that keeps happening, and about a draft spec that might help. It's at 0.6,
+still breakable, and this is exactly the room that should break it."
+
+The subtitle is a PROBLEM, not a promise. Slide 5 is where you pay it off —
+do not spend the punchline here.
+
+The JSON on the cover is doing quiet work: before you say a word, the room
+has seen that an OTE event is seven readable lines, and that it carries
+tags, languages, attendance mode and a CFP deadline. Those are the fields
+slide 5 says you tag by hand.
+-->
+
+---
+layout: default
+---
+
+# Where I'm coming from
+
+<div class="text-sm ote-faint -mt-1 mb-4">
+In tech communities since <strong class="text-[color:var(--ote-ink)]">1999</strong> · <strong class="text-[color:var(--ote-ink)]">12 years</strong> doing DevRel · <strong class="text-[color:var(--ote-ink)]">Developer Relations Lead</strong> at Esri
+</div>
+
+<img src="/community-journey.png" class="journey" alt="Timeline of community involvement from 1999 to today" />
+
+<style>
+.journey {
+width: 100%;
+max-height: 382px;
+object-fit: contain;
+border: 1px solid var(--ote-line);
+border-radius: var(--ote-radius);
+}
+</style>
+
+<!--
+~45 SECONDS. Do NOT walk this chart. It is scenery, not content — the room
+reads "this person has been doing this a long time" in two seconds and that
+is the entire job of the slide.
+
+Say one sentence over it and move on. Something like: "I've been in and
+around tech communities since 1999 — sixteen of them, nine I helped start.
+I am not a standards person. I'm a DevRel person who ended up with a
+mapping problem."
+
+If you feel the urge to explain a row, you are over time already.
+-->
+
+---
+layout: two-cols
+layoutClass: gap-6
+---
+
+# That mapping problem
+
+<div class="text-sm space-y-3 mt-4">
+
+<div>Since 2024 I lead <strong>Community Builders</strong> — a meta-community that brings together the people who run tech communities in Spain.</div>
+
+<div>We're building an open directory of them — <a href="https://directory.communitybuilders.dev/en/" target="_blank" rel="noopener">directory.communitybuilders.dev</a></div>
+
+</div>
+
+<div class="mt-5 text-sm border-l-4 border-[#2b5bd7] pl-3">
+But the directory is the means, not the goal. We map communities to find their <strong>leaders</strong> — and get them in one room to work on what they all run into: getting their events seen, and building relationships with companies like ours that are worth both sides' time.
+</div>
+
+<div v-click class="mt-5 text-sm ote-warn">
+Spain is one mid-sized country. Now multiply this by every country on the call.
+</div>
+
+::right::
+
+<div class="mt-6">
+<div class="ote-shot">
+<img src="/cb-directory.png" alt="Tech Communities in Spain — map of 346 in-person and hybrid communities" />
+</div>
+<div class="mt-3 text-xs ote-faint text-center leading-relaxed">
+Spain alone: <strong>~70</strong> major conferences a year<br>and <strong>200+</strong> meetups a month
+</div>
+</div>
+
+<style>
+.ote-shot {
+max-height: 420px;
+overflow: hidden;
+-webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+border: 1px solid var(--ote-line);
+border-radius: var(--ote-radius);
+box-shadow: 0 18px 44px -22px rgba(16,19,26,.4);
+}
+.ote-shot img { display: block; width: 100%; }
+</style>
+
+<!--
+~60 SECONDS.
+
+People will assume Community Builders is a directory play. Kill that in the
+first sentence: the directory is how we FIND the leaders. The point is the
+room we put them in.
+
+Two of the problems that room keeps landing on: nobody can see each other's
+events, and nobody has a clean way to work with companies like ours. OTE
+came out of the first one.
+
+ON THE CLICK — this is what earns the rest of the talk from an international
+audience. Spain is not special here. Every one of them has the same mess at
+home, and no one has counted it. Then move straight into the next slide.
+-->
+
+---
+layout: full
+class: '!p-0 croquis-slide'
+---
+
+<div class="h-full w-full flex items-center justify-center">
+<Croquis />
+</div>
+
+<style>
+.croquis-slide { background: #fffaf0 !important; }
+</style>
+
+<!--
+~2 MINUTES. Four clicks. Keep moving.
+
+CLICK 0 — Since the early 2000s: local groups, then more meetups and more
+conferences. Growth and diversification.
+
+CLICK 1 — COVID. Cancellations, then a fast move online. What came out the
+other side is three formats living side by side: in person, online, hybrid.
+Nothing collapsed back.
+
+CLICK 2 — Two things, and the order matters. First: the standards already
+exist. iCalendar lets you subscribe to dates. RSS carries updates.
+Schema.org is what search engines — and directory scrapers — read. Each
+solves a different piece, none of them describes a community's events on
+its own, and adoption is patchy.
+
+Then where it actually lives. Say out loud that this is NOT a sequence —
+all three at once, every day:
+ · Conference websites. One per event. A few publish schema.org; most
+   publish nothing a machine can read. What they offer you instead is a
+   mailing list and a social account to follow — per conference.
+ · Directories. Each with its own rules about what gets in. Useful,
+   partial, and never the same slice twice.
+ · Platforms — Meetup, Eventbrite, Sessionize, Luma. Growing, and mostly
+   closed: no open API to read the events back out.
+
+CLICK 3 — the question. Let it sit for a beat before you answer it:
+who has time to find, evaluate and subscribe to all of that, for every
+conference they might care about? Nobody does. The information is out
+there; the experience is broken.
+
+That last sentence hands off into the constellation slide.
+-->
+
+---
+layout: full
+class: '!px-8 !py-5'
+---
+
+# Where event information gets lost
+
+<FlowGraph />
+
+<!--
+~2.5–3 MINUTES. The centrepiece. 6 clicks. Talk to the picture, never read it.
+
+BASE — "Every tech event happening right now. Blue dots are meetups, orange
+ones conferences. Nobody anywhere actually has this picture."
+
+CLICK 1 — the directories arrive as overlapping shaded areas, each with its
+rule. Two things to point at, in this order:
+ · Dots that sit INSIDE an area but stay pale: physically in the region, not
+   in the directory. A meetup inside a conferences-only calendar is not
+   listed — it just looks like it is.
+ · The ringed dots in the overlaps: the handful everyone already knows,
+   listed in two directories at once. "Visibility compounds for the events
+   that already had it."
+Say the rules are reasonable. Everyone here knows or runs one of these.
+
+CLICK 2 — what it costs Ana to be in the picture at all. Point at the fan on
+her node: that is one meetup night, posted eight times by hand. The names
+are underneath — do not read them out, the count is the point.
+
+Then follow the two dashed arrows: she also has to ask each directory to
+list her, one at a time. And the third is crossed out — EuroTech is
+conferences only, so she cannot even apply. She did everything right and
+still cannot get into one of the three.
+
+This step clears itself when you move on; it is the cuttable one if you are
+over time.
+
+CLICK 3 — LUCIA, attendee. Everything she cannot see goes pale. One
+directory, plus two meetups she heard about by word of mouth. Ana's Rust
+meetup lights up red: exactly her query, and in none of it.
+
+CLICK 4 — OMAR, speaker. Different directories, so a different slice.
+Marco's conference covers travel and Omar never saw it.
+
+CLICK 5 — HANA, sponsor. Narrower still. The communities she wants to back
+are too small for any directory to carry.
+
+CLICK 6 — the line. Let it sit:
+"Nobody did anything wrong. They still never met."
+
+Then the handoff: that is not a directory problem. It's a format problem.
+-->
+
+---
+layout: default
+class: px-16
+---
+
+# There is no shortage of information about events.
+
+<div class="text-3xl font-semibold mt-3">What's missing is a way to <span class="ote-accent">get at it</span>.</div>
+
+<div class="grid grid-cols-2 gap-6 mt-10 text-sm">
+
+<div class="ote-card p-5">
+<div class="text-xs uppercase tracking-wide ote-accent mb-2">Interoperability</div>
+<div class="text-base font-semibold mb-2">The same event, described the same way, wherever it was published.</div>
+<div class="opacity-70">Right now every site, platform and directory invents its own shape — so nothing can be merged, compared or deduplicated without a human in the loop.</div>
+</div>
+
+<div class="ote-card p-5">
+<div class="text-xs uppercase tracking-wide ote-warn mb-2">Access</div>
+<div class="text-base font-semibold mb-2">And reachable without scraping anyone.</div>
+<div class="opacity-70">schema.org already gives a rich vocabulary. It doesn't give you something to subscribe to — so you still parse HTML, and you still break when the page changes.</div>
+</div>
+
+</div>
+
+<div v-click class="mt-9 text-xl text-center">
+Scraping is a tax paid by <strong>everyone</strong> who wants to build something with this.
+</div>
+
+<!--
+~45 SECONDS. The thesis, and it now arrives earned — the room has just
+watched the problem happen to three different people.
+
+Two halves, and they are genuinely different:
+ · INTEROPERABILITY — everyone describes an event differently, so nothing
+   merges. This is the half people usually name.
+ · ACCESS — even when the description IS good, getting it means scraping.
+   schema.org is the proof: excellent vocabulary, no feed. You can have
+   perfectly structured data that is still only reachable by parsing HTML.
+
+Do not say "accessibility" out loud to this room — they will hear a11y.
+Say access, or say "reachable without scraping".
+
+ON THE CLICK: scraping is a tax. Priya pays it in maintenance, Lucia pays
+it in events she never hears about, and the organizer pays it by publishing
+eight times. Nobody collects it. It is pure loss.
+
+Then: so what would it take to stop paying it?
+-->
+
+---
+layout: default
+class: px-14
+---
+
+# Nobody has to lose for this to work
+
+<div class="text-base opacity-70 -mt-1 mb-6">Everyone in this chain wants the same thing: events that get found, filled and supported.</div>
+
+<div class="grid grid-cols-3 gap-4 text-sm">
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Attendees</div>
+<div class="opacity-70">find the events they would actually have gone to</div>
+</div>
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Organizers</div>
+<div class="opacity-70">publish once, get carried everywhere, stop retyping</div>
+</div>
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Speakers</div>
+<div class="opacity-70">see CFPs while they are still open — and which cover travel</div>
+</div>
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Sponsors</div>
+<div class="opacity-70">judge fit without a round of emails to find out the basics</div>
+</div>
+
+<div class="ote-card p-4 !border-[#2b5bd7]">
+<div class="font-semibold mb-1 ote-accent">Directories</div>
+<div class="opacity-70">ingestion stops being scraping — and their own listings travel further</div>
+</div>
+
+<div class="ote-card p-4 !border-[#2b5bd7]">
+<div class="font-semibold mb-1 ote-accent">Platforms</div>
+<div class="opacity-70">become part of a wider ecosystem instead of a place data goes to sit</div>
+</div>
+
+</div>
+
+<div v-click class="mt-7 text-lg text-center">
+So the answer isn't another directory. It's a <strong>format</strong> everyone can speak.
+</div>
+
+<!--
+~50 SECONDS. The political slide, now stated as a gain rather than a defence.
+
+The old version of this slide said "we don't need more directories", which
+is true but lands as a complaint. This says the same thing by showing that
+nobody in the chain has to give anything up.
+
+SPEND YOUR TIME ON THE LAST TWO BOXES. Everyone in this room knows, runs or
+depends on a directory or a platform, and they are the ones who will wonder
+whether this is aimed at them:
+ · Directories: today ingestion means scraping and repair. With a format it
+   becomes a fetch. And whatever they curate can travel further, because
+   they can publish it back out.
+ · Platforms: an export is not a leak. It is how a platform stops being a
+   dead end and starts being infrastructure other people build on.
+
+ON THE CLICK, land it and move straight into the solution:
+"The answer isn't another directory. It's a format everyone can speak."
+
+EVERYONE is the operative word — do not let it shrink to directories. The
+shortest path in the whole picture has no directory in it at all: an
+organizer publishes a feed, and someone who cares subscribes to it
+directly. A format that only tools can speak would have missed that.
+-->
+
+---
+layout: default
+class: px-14
+---
+
+# What OpenTechEvents is
+
+<div class="text-xs ote-faint -mt-2 mb-3">An open data spec, not a platform. Two parts borrowed, one part new.</div>
+
+<div class="grid grid-cols-2 gap-x-6 gap-y-2 items-start text-xs">
+
+<div v-click="1" class="ote-card p-3">
+<div class="font-mono text-xs ote-faint mb-1">from iCalendar + RSS</div>
+<div class="font-semibold text-sm">A feed you can actually subscribe to</div>
+<div class="opacity-70 mt-0.5">schema.org can <em>describe</em> a list — <code>DataFeed</code>, <code>ItemList</code>. What it never settled is the operational part: how you find it, how you know it changed, what window it claims to cover. ICS and RSS settled that decades ago.</div>
+</div>
+
+<div v-click="1">
+
+```html
+<link rel="alternate"
+      type="application/ote+json"
+      href="/events.json"
+      title="Open Tech Events feed">
+```
+
+<div class="text-[0.6rem] opacity-60 mt-1.5">Same pattern as RSS autodiscovery. Nothing to register.</div>
+
+</div>
+
+<div v-click="2" class="ote-card p-3">
+<div class="font-mono text-xs ote-faint mb-1">from schema.org/Event</div>
+<div class="font-semibold text-sm">The vocabulary, close to 1:1</div>
+<div class="opacity-70 mt-0.5">Serialising an OTE event to schema.org is <em>“a rename, not a redesign”</em> — so search engines get it for free.</div>
+</div>
+
+<div v-click="2" class="row-span-2">
+
+<ExampleGrow />
+
+<div class="text-[0.6rem] opacity-60 mt-1.5">
+Everything in <span class="text-[#8fb0fb]">blue</span> already exists in schema.org/Event.<span v-click="3"> <span class="text-[#b08a4e] font-semibold">The amber lines have no field there.</span></span>
+</div>
+
+</div>
+
+<div v-click="3" class="ote-card p-3 !border-[#2b5bd7]">
+<div class="font-mono text-xs ote-accent mb-1">what neither of them had</div>
+<div class="font-semibold text-sm">The parts a community event needs</div>
+<div class="opacity-70 mt-0.5">Who may attend · a data licence on the data itself · translations · where it came from and how to fix it · and CFP detail down to whether travel is covered.</div>
+</div>
+
+</div>
+
+<style>
+.slidev-layout pre { font-size: .6rem !important; line-height: 1.55 !important; padding: .7em .85em !important; margin: 0 !important; }
+</style>
+
+<!--
+~2 MINUTES. 3 clicks, and the example grows with them.
+
+OPEN HONESTLY: almost nothing here is new. The work was deciding what to
+borrow.
+
+CLICK 1 — distribution, from iCalendar and RSS. A feed at a URL you own,
+found with one line in your head. Same pattern as RSS autodiscovery:
+nothing to register, no account, no server. A static file is enough.
+
+BE PRECISE HERE. schema.org CAN describe a list of events — DataFeed and
+ItemList are both in core. What it never settled is the operational part:
+no discovery convention, no agreed way to say when the feed last changed or
+what window it claims to cover, and no validation contract. ICS and RSS
+settled all of that decades ago. The gap is conventions, not vocabulary —
+and if you say "schema.org has no feed" somebody will correct you.
+
+CLICK 2 — vocabulary, from schema.org/Event. The spec's own words:
+serialising an OTE event to schema.org is "a rename, not a redesign".
+Point at the JSON: attendance mode, tags, languages, status, organizers —
+all of that already exists in schema.org. OTE did not invent it and should
+not have.
+
+CLICK 3 — the amber lines appear inside the same example. Do not read them
+out; point at the colour and say what the colour means: everything blue is
+already schema.org, everything amber is what core schema.org has no answer
+for. An explicit IANA timezone, who may attend, a data licence on the data
+itself, translations, provenance and corrections, and CFP detail down to
+whether travel is covered.
+
+BE CAREFUL WITH THE CFP CLAIM. schema.org has a PENDING property called
+hasParticipationOffer (domain Event, range Offer) that covers calls for
+proposals. Pending is not core: unstable, and not consumed by the big
+search engines. If someone raises it — and in this room someone might —
+agree immediately, say it is pending rather than core, and note that it
+carries no travel or accommodation detail. Backup slide has the long
+version. Never defend a claim you have not checked.
+
+Say the draft status out loud: 0.6, fields can still change. That is the
+invitation, and it sets up the ask.
+
+IF SOMEONE ASKS "why not just schema.org?" — that is the right question and
+the answer is on this slide: vocabulary without distribution. Backup slide
+has the short version.
+-->
+
+---
+layout: default
+---
+
+# The loop already closes
+
+<LoopDiagram />
+
+<!--
+~2 MINUTES. 3 clicks.
+
+BASE — Ana writes one feed, at her own URL. That is the whole act of
+publishing.
+
+CLICK 1 — iCalendar, RSS and schema.org are GENERATED from it, not retyped.
+This is the sentence to land: she never had to choose between standards.
+She got all three, and she maintains none of them.
+
+CLICK 2 — who is on the other end, and name them as the people from earlier:
+Lucia the attendee, Omar the speaker, Hana the sponsor, Priya's directory,
+plus bots, newsletters, search, and a widget on Ana's own site. Then the
+part that matters most to them: they consume it IN THE TOOLS THEY ALREADY
+USE. Lucia subscribes in her calendar app. Omar reads RSS. Google reads the
+JSON-LD. Nobody downloads anything, nobody signs up for anything.
+
+CLICK 3 — and anything that wants the richer data can skip the exports and
+read the OTE feed itself. Priya's directory does that. So does a bot. The
+exports are a courtesy to tools that already exist; the feed is for tools
+that want everything.
+
+SAY IT PLAINLY: adopting OTE costs the consumer side nothing. That is the
+difference between a format and a platform.
+
+(The "a directory can also publish its own feed" idea used to live here. It
+is now on "What it would take", where it belongs — it is an ask, not a
+mechanism.)
+-->
+
+---
+layout: default
+class: px-12
+---
+
+# It runs today
+
+<div class="text-xs ote-faint -mt-2 mb-3">One real adopter, end to end: <a href="https://eventos.wiki" target="_blank" rel="noopener">eventos.wiki</a> — a directory with <strong>167 events</strong> in its feed.</div>
+
+<div class="grid grid-cols-3 gap-4 text-xs">
+
+<div v-click="1">
+<div class="ote-shot"><img src="/demo-adopter.png" alt="The adopter view for the eventos.wiki feed" /></div>
+<div class="mt-2"><strong>1 · The feed, described</strong></div>
+<div class="opacity-70">167 events, spec 0.6.0, CC-BY-4.0, last updated — read straight from the file.</div>
+</div>
+
+<div v-click="2">
+<div class="ote-shot"><img src="/demo-validator.png" alt="The validator checking the eventos.wiki feed" /></div>
+<div class="mt-2"><strong>2 · Anyone can check it</strong></div>
+<div class="opacity-70">Paste a URL, get a verdict. Same code the CLI and CI use.</div>
+</div>
+
+<div v-click="3">
+<div class="ote-shot"><img src="/demo-widget.png" alt="The embeddable widget rendering the feed" /></div>
+<div class="mt-2"><strong>3 · Anyone can render it</strong></div>
+<div class="opacity-70">One <code>&lt;script&gt;</code> tag and one element. Calendar and RSS generated from the same file.</div>
+</div>
+
+</div>
+
+<div v-click="4" class="mt-5 text-sm">
+<strong>9</strong> feeds published · <strong>16</strong> working tools · and it is nearly all one country.
+<span class="ote-warn">That's the honest status, not a soft launch.</span>
+</div>
+
+<style>
+.ote-shot { max-height: 210px; overflow: hidden; border: 1px solid var(--ote-line); border-radius: 8px; box-shadow: 0 10px 28px -16px rgba(16,19,26,.4); }
+.ote-shot img { display: block; width: 100%; }
+</style>
+
+<!--
+~75 SECONDS. LIVE DEMO SLOT. The three screenshots are the fallback — use
+them if the network is bad or you are over time.
+
+If you do it live, these three URLs, in this order, and nothing else:
+
+1. opentechevents.org/?adopter=https://eventos.wiki/events.json#adopters
+   "This is a real directory's feed, described by the file itself: 167
+   events, spec version, licence, when it last changed. Nobody typed that
+   summary — it is read from the feed."
+
+2. validator.opentechevents.org/?doc=https://eventos.wiki/events.json
+   "And anyone can check it. Same code the CLI and CI use."
+
+3. tools.opentechevents.org/embed/?feed=https://eventos.wiki/events.json
+   "One script tag, one element, and that feed is on your site — as a
+   calendar, a list or cards."
+
+⚠️ The adopter dialog on opentechevents.org is still in Spanish even with
+the site switched to EN. Either get that fixed before the call or stay on
+the validator and the widget, which are both English.
+
+CLICK 4 — ground it, and do not oversell: nine feeds, sixteen working
+tools, and almost all of it in one country. Small, working, and it needs to
+not be only Spain.
+-->
+
+---
+layout: default
+class: px-14
+---
+
+# What it would take
+
+<div class="text-xs ote-faint -mt-2 mb-5">Three moves, and they are not equally hard.</div>
+
+<div class="grid grid-cols-3 gap-6 text-sm">
+
+<div v-click="1">
+<div class="text-xs uppercase tracking-wide ote-accent mb-2">Organizers</div>
+<div class="font-semibold text-base mb-2">Publish a feed</div>
+<ul class="opacity-75 space-y-1 list-disc list-inside">
+<li>Works today</li>
+<li>An <strong>agent skill</strong> writes it from your event page</li>
+<li>Or the <strong>web editor</strong>, if you prefer a form</li>
+<li>Needs volume, not convincing</li>
+</ul>
+</div>
+
+<div v-click="2">
+<div class="text-xs uppercase tracking-wide ote-warn mb-2">Platforms</div>
+<div class="font-semibold text-base mb-2">Add an export</div>
+<ul class="opacity-75 space-y-1 list-disc list-inside">
+<li>Meetup · Luma · Eventbrite · Sessionize · pretix</li>
+<li>One checkbox</li>
+<li>Thousands of organizers, none of them writing JSON</li>
+<li class="ote-warn font-semibold">The biggest single unlock</li>
+</ul>
+</div>
+
+<div v-click="3">
+<div class="text-xs uppercase tracking-wide ote-ok mb-2">Directories</div>
+<div class="font-semibold text-base mb-2">Accept feeds. Publish one.</div>
+<ul class="opacity-75 space-y-1 list-disc list-inside">
+<li>Take a feed URL, not a form</li>
+<li>Stays in sync on its own</li>
+<li>Then publish your own</li>
+<li>And read each other's</li>
+</ul>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-4 mt-7 text-sm">
+
+<div v-click="4" class="ote-card p-4">
+<div class="font-semibold mb-1">And it doesn't have to wait for them</div>
+<div class="opacity-75"><a href="https://eventos.wiki" target="_blank" rel="noopener">eventos.wiki</a> already does this: a community links its Meetup or Luma account, eventos.wiki <strong>syncs the events and re-publishes them as OTE</strong>. A directory that also publishes can carry the organizers who will never publish anything themselves.</div>
+</div>
+
+<div v-click="5" class="ote-card p-4 !border-[#b06d00]">
+<div class="font-semibold mb-1 ote-warn">Open question</div>
+<div class="opacity-75">What those platforms hold is thinner than OTE — no CFP, no eligibility, no licence, no translations. <strong>How does the organizer top up an imported event?</strong> Viable, not built. That is a real gap, and it's on the list.</div>
+</div>
+
+</div>
+
+<!--
+~60 SECONDS. 4 clicks. One sentence per column, then stop.
+
+ORGANIZERS — works today. Kill the objection before it is raised: nobody
+hand-writes JSON. An agent skill builds the feed from an event page; a web
+editor does it as a form. What this needs is volume, not persuasion.
+
+PLATFORMS — the biggest single unlock, but NOT a blocker, and the
+distinction matters. Most organizers will never write JSON and should not
+have to; one export checkbox would bring thousands of them at once. Several
+people in this room have relationships with these platforms, and that
+introduction is worth more than a pull request. But nothing waits on it —
+see click 4.
+
+DIRECTORIES — two asks. A feed URL instead of a form, so listings stay in
+sync instead of rotting. And then publish your own.
+
+CLICK 4 — the obvious hole in the plan is "what if the platforms never move,
+and most organizers never publish?" The answer already exists and is
+running: eventos.wiki lets a community link its Meetup or Luma account,
+syncs the events, and re-publishes them as OTE. The closed platform does
+not have to cooperate. The community routes around it.
+
+CLICK 5 — and the honest gap, which you should volunteer rather than be
+asked about. What Meetup or Luma holds is thinner than OTE: no CFP, no
+eligibility, no licence, no translations. So an imported event arrives
+incomplete, and there is no good way yet for the organizer to top it up.
+Viable, not built.
+
+That is a genuinely unsolved problem, and saying so here is what makes the
+next slide's "tell us what's missing" sound like an invitation instead of a
+formality.
+-->
+
+---
+layout: two-cols
+layoutClass: gap-6
+hide: true
+---
+
+# Where I ran out of spec
+
+<div class="text-sm space-y-3 mt-4">
+
+<div>I had to compare 86 conferences for work. <strong>OTE 0.6 carries some of what I needed</strong> — tags, languages, attendance mode, the CFP window, whether travel and accommodation are covered.</div>
+
+<div>The rest I invented, in my own corner, where it helps nobody else:</div>
+
+<div class="font-mono text-xs opacity-80 leading-relaxed">audience: · industry: · format: · lang: ·<br>ecosystem: · reach: · region:</div>
+
+<div v-click>
+And one I think is genuinely missing: a <strong>sponsor prospectus</strong> — a link and a few numbers, so an organisation can judge an event without emailing anyone to ask.
+</div>
+
+<div v-click class="border-l-4 border-[#2b5bd7] pl-3">
+OTE allows extra fields on purpose, and they <strong>graduate into the core</strong> when real feeds show people actually using them.<br>
+<span class="opacity-70">So the question isn't whether the spec is finished.</span>
+</div>
+
+<div v-click class="text-lg font-semibold">
+What did <em>you</em> have to invent?
+</div>
+
+</div>
+
+::right::
+
+<div class="mt-10">
+<img src="/confwatch.png" class="rounded shadow-lg border border-[#e3e6ea]" alt="Conferences we follow" />
+<div class="mt-2 text-xs opacity-55 text-center">
+<a href="https://confs.rauljimenez.info/" target="_blank" rel="noopener">confs.rauljimenez.info</a> — mine, built for one company, every field tagged by hand
+</div>
+<div class="mt-4 text-xs text-center">
+<a href="https://opentechevents.org/extensions/" target="_blank" rel="noopener">opentechevents.org/extensions</a>
+</div>
+</div>
+
+<!--
+~75 SECONDS, and it sets up the ask on the next slide. 3 clicks.
+
+This is the worked example of "try to break it", not a tool demo. Do not
+walk the UI.
+
+"I needed to compare 86 conferences. Some of what I needed OTE already has.
+The rest I invented in my own corner — a tag family with prefixes — where
+it is useful to exactly one person: me."
+
+CLICK 1 — the sponsor prospectus. This one lands for a DevRel room: every
+sponsorship conversation today starts with an email asking for a PDF. A
+link and a few numbers in the feed would remove a whole round trip.
+
+CLICK 2 — how extensions work, and this is the part people do not expect:
+extra fields are allowed on purpose, and they graduate into the core when
+the real feeds show adoption. So nobody has to win an argument first — you
+publish the field, and the data decides.
+
+CLICK 3 — the question. Ask it, then STOP TALKING. If anyone answers out
+loud, that is worth more than the rest of your slot.
+
+RECORDED TALK — say this here:
+"I'm not proposing a spec so my employer can plan its calendar. DevRel is
+just the version of this problem someone pays me to care about."
+-->
+
+---
+layout: default
+---
+
+# What I actually want from this room
+
+<div class="mt-6 ote-card p-5 !border-2 !border-[#2b5bd7]">
+<div class="text-xs uppercase tracking-wide ote-accent mb-2">The main one</div>
+<div class="text-2xl font-semibold">Does this belong at the DevRel Foundation?</div>
+<div class="mt-3 opacity-75">An open event format needs neutral stewardship to be trusted — not one community's project. I don't know if this is the right home. That's a question for you, not a proposal from me.</div>
+</div>
+
+<div class="grid grid-cols-2 gap-4 mt-6 text-sm">
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Tell us what's missing</div>
+<div class="opacity-70">One event of yours OTE can't describe, one field you'd need. Extra fields are allowed on purpose and <strong>graduate into the core</strong> when real feeds use them — so nobody has to win an argument first.</div>
+<div class="text-xs mt-1"><a href="https://opentechevents.org/extensions/" target="_blank" rel="noopener">opentechevents.org/extensions</a></div>
+</div>
+
+<div class="ote-card p-4">
+<div class="font-semibold mb-1">Make the introduction</div>
+<div class="opacity-70">This has to reach event platforms, conference organizers, directory maintainers — and you already know them. Not “back this spec”: just explain the problem, and let them judge whether it's theirs too.</div>
+</div>
+
+</div>
+
+<div class="mt-7 flex gap-8 text-sm opacity-80">
+<div><strong><a href="https://opentechevents.org/why/" target="_blank" rel="noopener">opentechevents.org</a></strong> · the spec and the why</div>
+<div><strong><a href="https://github.com/OpenTechEvents/opentechevents-spec/discussions" target="_blank" rel="noopener">github.com/OpenTechEvents</a></strong> · issues &amp; discussions</div>
+</div>
+
+<!--
+~90 SECONDS, then stop talking.
+
+Lead with the Foundation question and make it a genuine question. Do not
+pitch it — this room will react much better to "I don't know if this is the
+right home, tell me" than to "I propose the Foundation adopt this."
+Concretely: what would it even take? Who should I be talking to?
+
+Then the two smaller asks.
+
+TELL US WHAT'S MISSING — frame it as openness, not as a confession. Extra
+fields are allowed by design and graduate into the core when the real feeds
+show people using them. Nobody has to win an argument to get a field in;
+they publish it, and the data decides. That is the most useful thing anyone
+can send while this is still 0.x.
+
+MAKE THE INTRODUCTION — this is the ask that fits this room specifically.
+They have the contacts: platforms, conference organizers, directory
+maintainers. Be explicit that you are not asking them to endorse anything —
+just to explain the problem to someone who could act on it, and let that
+person decide whether it is their problem too.
+
+CLOSE ON THE ROOM, NOT THE SPEC:
+"Even if OTE turns out to be the wrong answer, the question stands: your
+events and the communities that would amplify them still have no shared
+format. If someone has a better answer, I would genuinely rather adopt it."
+
+AFTER THE CALL: post this deck plus the open questions in the Touchpoints
+GitHub Discussions thread. The async discussion is worth more than the 12
+minutes.
+-->
+
+---
+layout: default
+class: px-16
+---
+
+<div class="grid grid-cols-[1.15fr_auto] gap-12 items-center h-full">
+
+<div>
+
+# Thank you
+
+<div class="mt-5 space-y-3 text-base">
+<div>Tell me what OTE <strong>can't</strong> describe yet.</div>
+<div>Introduce it to someone who'd have to implement it.</div>
+<div>And tell me whether this belongs at the Foundation.</div>
+</div>
+
+<div class="mt-7 text-sm space-y-1">
+<div><a href="https://opentechevents.org/why/" target="_blank" rel="noopener">opentechevents.org/why</a> · the problem, in long form</div>
+<div><a href="https://github.com/OpenTechEvents/opentechevents-spec/discussions" target="_blank" rel="noopener">github.com/OpenTechEvents</a> · issues &amp; discussions</div>
+</div>
+
+<div class="mt-8 text-xs ote-faint">OpenTechEvents Specification · Draft 0.6 · still breakable · that's the point</div>
+
+</div>
+
+<div class="text-center">
+<img src="/avatar.png" class="avatar" alt="Raúl Jiménez Ortega" />
+<div class="mt-3 font-semibold text-base">Raúl Jiménez Ortega</div>
+<div class="text-xs ote-faint">Developer Relations Lead, Esri · Community Builders</div>
+
+<img src="/qr-links.png" class="qr mt-5" alt="QR code to links.rauljimenez.info" />
+<div class="mt-2 text-sm"><a href="https://links.rauljimenez.info/" target="_blank" rel="noopener">links.rauljimenez.info</a></div>
+<div class="text-xs ote-faint mt-1">LinkedIn · Bluesky · Mastodon · GitHub</div>
+<div class="text-xs ote-faint">— wherever you already are</div>
+</div>
+
+</div>
+
+<style>
+.avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto; border: 3px solid var(--ote-accent); }
+.qr { width: 148px; height: 148px; margin: 1.1rem auto 0; border: 1px solid var(--ote-line); border-radius: 8px; padding: 7px; background: #fff; }
+</style>
+
+<!--
+Leave this up for the whole Q&A — the QR needs time on screen, and the
+three asks are the only thing worth having visible while people talk.
+
+Do not read the asks again. You just made them. Say something like:
+"That's it — the links are there, and I'm easy to find. I'd rather spend
+the rest of the time on your questions than on my slides."
+
+Backup slides follow. Don't present them.
+-->
+
+---
+layout: default
+class: px-14
+---
+
+# Backup · “why not just…”
+
+<div class="grid grid-cols-2 gap-x-7 gap-y-5 mt-5 text-xs">
+
+<div>
+<div class="font-semibold text-sm mb-1">…schema.org?</div>
+<div class="opacity-70">Vocabulary without the operational conventions. <code>DataFeed</code> and <code>ItemList</code> can describe a list, but nothing settles discovery, freshness, coverage or validation — so nobody ships one. OTE maps to schema.org closely and exports it.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">…iCalendar?</div>
+<div class="opacity-70">Subscription without vocabulary. No CFP, no pricing, no tags, no eligibility, no feed metadata. OTE exports <code>.ics</code> too — and borrows its date model.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">…ActivityPub / Mobilizon?</div>
+<div class="opacity-70">Those ask you to join a network. OTE is a file at your own URL — zero infrastructure, and perfectly happy to be fed into those networks by someone else.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">Doesn’t schema.org have CFPs now?</div>
+<div class="opacity-70">Partly. <code>hasParticipationOffer</code> (Event → Offer) covers calls for proposals, but it sits in schema.org’s <strong>pending</strong> area, not core, and carries no travel or accommodation detail. If it graduates, OTE should align.</div>
+</div>
+
+</div>
+
+<!--
+Q&A ammunition. Never presented — you stop at "Thank you". Costs no time.
+-->
+
+---
+layout: default
+class: px-14
+---
+
+# Backup · the awkward ones
+
+<div class="grid grid-cols-2 gap-x-7 gap-y-5 mt-5 text-xs">
+
+<div>
+<div class="font-semibold text-sm mb-1">Who decides what goes in the spec?</div>
+<div class="opacity-70">Open question, and part of why governance matters. Today it’s GitHub issues and discussions, 0.x, nothing locked. Extra fields are allowed and graduate into the core once real feeds use them.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">What stops spam?</div>
+<div class="opacity-70">Nothing in the format — by design. Curation stays with each consumer, exactly as it does today. A format only makes ingestion cheap; it doesn’t decide what deserves listing.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">Why should I trust this will last?</div>
+<div class="opacity-70">You shouldn’t, yet. It’s a static file under an open licence at a URL you control — the worst case is you’re left with a well-structured JSON file.</div>
+</div>
+
+<div>
+<div class="font-semibold text-sm mb-1">Why translations instead of one feed per language?</div>
+<div class="opacity-70">JSON-LD can tag values by language, so this isn’t expressiveness — it’s <strong>identity</strong>. Parallel feeds mean the same <code>id</code> twice (aggregators pick a winner) or two <code>id</code>s (two events downstream for one), and they drift apart. One event, one id — nothing to deduplicate.</div>
+</div>
+
+</div>
+
+<!--
+Also know that prior art is documented at opentechevents.org/prior-art, in
+case someone asks whether anyone has tried this before. They have.
+-->

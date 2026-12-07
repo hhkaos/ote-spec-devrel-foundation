@@ -1,0 +1,124 @@
+/* Palette lifted from opentechevents.org (:root custom properties) */
+:root {
+  --ote-ink: #10131a;
+  --ote-ink-soft: #4a5265;
+  --ote-ink-faint: #6f7787;
+  --ote-bg: #ffffff;
+  --ote-bg-alt: #f6f7f9;
+  --ote-bg-dark: #10131a;
+  --ote-line: #e3e6ea;
+  --ote-accent: #2b5bd7;
+  --ote-accent-soft: #eaf0fe;
+  --ote-accent-ink: #1e46ab;
+  --ote-ok: #0f8a5f;
+  --ote-warn: #b06d00;
+  --ote-radius: 10px;
+}
+
+.slidev-layout {
+  --slidev-theme-primary: var(--ote-accent);
+  background: var(--ote-bg);
+  color: var(--ote-ink);
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  color: var(--ote-ink);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.slidev-layout h1 { font-weight: 800; }
+
+.slidev-layout code {
+  background: var(--ote-bg-alt);
+  border: 1px solid var(--ote-line);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  font-size: 0.88em;
+  color: var(--ote-accent-ink);
+}
+
+/* Code blocks echo the site's dark events.json panel */
+.slidev-layout pre.shiki,
+.slidev-layout .slidev-code-wrapper pre {
+  background: var(--ote-bg-dark) !important;
+  border-radius: var(--ote-radius);
+  padding: 1em 1.1em;
+}
+.slidev-layout pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+
+.ote-accent { color: var(--ote-accent); }
+.ote-ok     { color: var(--ote-ok); }
+.ote-warn   { color: var(--ote-warn); }
+.ote-faint  { color: var(--ote-ink-faint); }
+
+/* The OTE badge, as it appears in the site header */
+.ote-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ote-ink);
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  border-radius: 7px;
+  font-family: var(--slidev-code-font-family, ui-monospace, monospace);
+}
+
+/* Draft ribbon, same wording device the site uses */
+.ote-draft {
+  display: inline-block;
+  background: var(--ote-warn);
+  color: #fff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25em 0.6em;
+  border-radius: 999px;
+}
+
+.ote-card {
+  border: 1px solid var(--ote-line);
+  border-radius: var(--ote-radius);
+  background: var(--ote-bg);
+}
+
+/* Presentation hygiene: no I-beam pointer, no accidental text selection
+   mid-talk. Links keep their own pointer and stay selectable. */
+.slidev-layout,
+.slidev-layout * {
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.slidev-layout a,
+.slidev-layout a * {
+  cursor: pointer;
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+
+/* Code stays selectable — you may want to copy from it during the demo */
+.slidev-layout pre,
+.slidev-layout pre * {
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+}
+
+.slidev-layout a {
+  color: var(--ote-accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(43, 91, 215, .3);
+  transition: border-color .15s ease;
+}
+.slidev-layout a:hover { border-bottom-color: var(--ote-accent); }
