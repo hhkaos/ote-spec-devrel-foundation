@@ -367,47 +367,73 @@ class: px-16
 
 # There is no shortage of information about events.
 
-<div class="text-3xl font-semibold mt-3">What's missing is a way to <span class="ote-accent">get at it</span>.</div>
+<div class="text-3xl font-semibold mt-3">It needs to be easier to <span class="ote-accent">share, reuse, and update</span>.</div>
 
 <div class="grid grid-cols-2 gap-6 mt-10 text-sm">
 
 <div class="ote-card p-5" v-click="1">
 <div class="text-xs uppercase tracking-wide ote-accent mb-2" >Interoperability</div>
-<div class="text-base font-semibold mb-2">The same event, described the same way, wherever it was published.</div>
-<div class="opacity-70">Right now every site, platform and directory invents its own shape/vocabulary. So nothing can be merged, compared or deduplicated without a human in the loop.</div>
+<div class="text-base font-semibold mb-2">Event details that anyone can reuse.</div>
+<ul class="opacity-70 space-y-1 list-disc list-outside pl-4">
+<li>Schema.org gives events a common vocabulary. Details like speaker travel support need more specific fields.</li>
+<li>A 1:1 mapping lets directories import shared fields directly.</li>
+<li>Shared identifiers help directories spot duplicates across sources.</li>
+</ul>
 </div>
 
 <div class="ote-card p-5" v-click="2">
-<div class="text-xs uppercase tracking-wide ote-warn mb-2">Access</div>
-<div class="text-base font-semibold mb-2">Reachable without scraping anyone.</div>
-<div class="opacity-70">schema.org already gives a rich vocabulary. It doesn't give you something to subscribe to — so you still parse HTML, and you still break when the page changes.</div>
+<div class="text-xs uppercase tracking-wide ote-warn mb-2">Access &amp; Collaboration</div>
+<div class="text-base font-semibold mb-2">Easy to fetch, with clear terms for reuse.</div>
+<ul class="opacity-70 space-y-1 list-disc list-outside pl-4">
+<li>A stable feed and update timestamps help directories keep listings current.</li>
+<li>An explicit data license clarifies permitted uses.</li>
+<li>A correction link tells readers where to report errors or improvements to the publisher.</li>
+</ul>
 </div>
 
 </div>
 
 <div v-click="3" class="mt-9 text-xl text-center">
-Scraping is a tax paid by <strong>everyone</strong> who wants to build something with this.
+A venue change should reach <strong>every directory</strong> that picked up the event.
 </div>
 
 <!--
 ~45 SECONDS. The thesis, and it now arrives earned — the room has just
 watched the problem happen to three different people.
 
-Two halves, and they are genuinely different:
- · INTEROPERABILITY — everyone describes an event differently, so nothing
-   merges. This is the half people usually name.
- · ACCESS — even when the description IS good, getting it means scraping.
-   schema.org is the proof: excellent vocabulary, no feed. You can have
-   perfectly structured data that is still only reachable by parsing HTML.
+CLICK 1 — A platform can add Schema.org markup when an organizer publishes
+an event. On an independent event site, the organizer needs a way to add it
+and a reason to do so. Google documents how the markup can help people find
+events in Search. A directory can map Schema.org's name to its own Event Title
+field and fill it in automatically. It can still ask the organizer to choose
+from its own topic categories. Think of Omar, who needs to know whether the
+conference covers his travel. That takes a more specific field.
+
+If two volunteers list the same conference under different titles, both can
+link to the organizer's page for that edition. Agree on which reference to
+reuse, what counts as a separate occurrence, and how to keep track of where
+each listing came from. Without a shared reference, title, date and venue can
+suggest a match for someone to review before merging.
+
+CLICK 2 — A stable feed gives directories one place to check for updates.
+The feed's updatedAt records when it was generated. An event's own updatedAt,
+when present, records when its data last changed. Directories can compare
+versions to tell whether, for example, the venue changed. An optional push
+service could alert subscribers to check the feed sooner.
+
+A data license clarifies how the data can be reused. If a reader spots a
+wrong venue or a stale date, the contributing field can point to where they
+can report it to the publisher of that record.
 
 Do not say "accessibility" out loud to this room — they will hear a11y.
-Say access, or say "reachable without scraping".
+Say access and collaboration.
 
-ON THE CLICK: scraping is a tax. Priya pays it in maintenance, Lucia pays
-it in events she never hears about, and the organizer pays it by publishing
-eight times. Nobody collects it. It is pure loss.
+CLICK 3 — If Priya spots the wrong venue in a feed, she can report it to
+the publisher. Once the publisher fixes it, each directory can pick up the
+correction the next time it reads the feed. Lucia sees the new venue in the
+directory she already uses.
 
-Then: so what would it take to stop paying it?
+Then: who benefits when that works?
 -->
 
 ---
