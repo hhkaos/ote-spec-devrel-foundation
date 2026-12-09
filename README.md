@@ -44,7 +44,7 @@ blue onto it would flatten that.
 | 6 | no shortage of information: what's missing is interoperability **and** access |
 | 7 | a shared format helps events reach more people through existing channels |
 | 12 | organizers publish · platforms export · directories accept feeds **and publish one** |
-| 12 | tell us what's missing · make the introduction |
+| 12 | tell us what's missing · bring the idea to your community |
 
 The problem section is a single long beat (4–5) and the thesis lands at 6.
 
@@ -82,7 +82,7 @@ npm run export:notes # speaker notes as PDF
 | 9 | The loop already closes | ~2m | 3 clicks. Click 3 is the direct-read path |
 | 10 | It runs today | 75s | **LIVE DEMO SLOT** — eventos.wiki, 3 URLs |
 | 11 | What it would take | 75s | 5 clicks. Platforms = biggest unlock, **not** a blocker — the eventos.wiki bridge |
-| 12 | What I want from this room | 90s | CTA = Foundation stewardship |
+| 12 | What I want from this room | 90s | Could the Foundation convene people across regions, and should it help drive and steward an effort like this? |
 | 13 | Thank you | — | Photo, the three asks, and a QR to links.rauljimenez.info. **Leave it up for the whole Q&A** |
 | 14 | Backup · “why not just…” | — | Q&A only. You stop at 13 |
 | 15 | Backup · the awkward ones | — | Q&A only |

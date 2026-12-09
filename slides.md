@@ -736,10 +736,10 @@ class: px-14
 <div class="text-xs uppercase tracking-wide ote-accent mb-2">Organizers</div>
 <div class="font-semibold text-base mb-2">Publish a feed</div>
 <ul class="opacity-75 space-y-1 list-disc list-inside">
-<li>Works today</li>
-<li>An <strong>agent skill</strong> writes it from your event page</li>
-<li>Or the <strong>web editor</strong>, if you prefer a form</li>
-<li>Needs volume, not convincing</li>
+<li>In beta today (<strong>experimental</strong>)</li>
+<li>Draft a feed from your event page with an <strong>agent skill</strong></li>
+<li>Or create it with the <strong>web editor</strong></li>
+<li>We're learning from real events</li>
 </ul>
 </div>
 
@@ -784,9 +784,10 @@ class: px-14
 <!--
 ~60 SECONDS. 4 clicks. One sentence per column, then stop.
 
-ORGANIZERS — works today. Kill the objection before it is raised: nobody
-hand-writes JSON. An agent skill builds the feed from an event page; a web
-editor does it as a form. What this needs is volume, not persuasion.
+ORGANIZERS — publishing with these tools is in experimental beta. You can
+draft a feed from an event page with the agent skill or create one with the
+web editor. Review the feed before publishing. Trying this with real events
+is teaching us where the tools help and where organizers need more support.
 
 PLATFORMS — the biggest single unlock, but NOT a blocker, and the
 distinction matters. Most organizers will never write JSON and should not
@@ -894,20 +895,21 @@ layout: default
 <div class="mt-6 ote-card p-5 !border-2 !border-[#2b5bd7]">
 <div class="text-xs uppercase tracking-wide ote-accent mb-2">The main one</div>
 <div class="text-2xl font-semibold">Does this belong at the DevRel Foundation?</div>
-<div class="mt-3 opacity-75">An open event format needs neutral stewardship to be trusted — not one community's project. I don't know if this is the right home. That's a question for you, not a proposal from me.</div>
+<div class="mt-3 opacity-75">In Spain, we're finding early adopters one conversation at a time. This network could bring together organizers, platforms, and directories from more regions to test what a shared event format needs across languages and event types.</div>
 </div>
 
 <div class="grid grid-cols-2 gap-4 mt-6 text-sm">
 
 <div class="ote-card p-4">
 <div class="font-semibold mb-1">Tell us what's missing</div>
-<div class="opacity-70">One event of yours OTE can't describe, one field you'd need. Extra fields are allowed on purpose and <strong>graduate into the core</strong> when real feeds use them — so nobody has to win an argument first.</div>
+<div class="opacity-70">Something OTE can't describe, one field you'd need. Extra fields are allowed on purpose and <strong>graduate into the core</strong> when real feeds use them.</div>
 <div class="text-xs mt-1"><a href="https://opentechevents.org/extensions/" target="_blank" rel="noopener">opentechevents.org/extensions</a></div>
 </div>
 
 <div class="ote-card p-4">
-<div class="font-semibold mb-1">Make the introduction</div>
-<div class="opacity-70">This has to reach event platforms, conference organizers, directory maintainers — and you already know them. Not “back this spec”: just explain the problem, and let them judge whether it's theirs too.</div>
+<div class="font-semibold mb-1">Bring the idea to your network</div>
+<div class="opacity-70">Explain what a shared event format could make possible. Feel free to reuse or adapt these slides, or introduce us to someone who could try the format.</div>
+<div class="text-xs mt-1"><a href="https://github.com/hhkaos/ote-spec-devrel-foundation" target="_blank" rel="noopener">Find this slide source on GitHub</a></div>
 </div>
 
 </div>
@@ -920,10 +922,16 @@ layout: default
 <!--
 ~90 SECONDS, then stop talking.
 
-Lead with the Foundation question and make it a genuine question. Do not
-pitch it — this room will react much better to "I don't know if this is the
-right home, tell me" than to "I propose the Foundation adopt this."
-Concretely: what would it even take? Who should I be talking to?
+In Spain, we've been reaching organizers and directories one at a time.
+That could already help us solve local problems. I think there's a bigger
+opportunity if the same format can work for people in different countries.
+
+A local meetup, a multilingual conference, and a directory that covers
+several countries can each show us different gaps. **Could the Foundation
+bring those groups together to test the format with real events?** As more
+communities depend on it, neutral stewardship would help them trust and
+shape it together. Ask whether the Foundation would be the right home to
+help drive and steward a project like this.
 
 Then the two smaller asks.
 
@@ -933,11 +941,17 @@ show people using them. Nobody has to win an argument to get a field in;
 they publish it, and the data decides. That is the most useful thing anyone
 can send while this is still 0.x.
 
-MAKE THE INTRODUCTION — this is the ask that fits this room specifically.
-They have the contacts: platforms, conference organizers, directory
-maintainers. Be explicit that you are not asking them to endorse anything —
-just to explain the problem to someone who could act on it, and let that
-person decide whether it is their problem too.
+BRING THE IDEA TO YOUR COMMUNITY
+
+"I think broad adoption could take years. A project like this would need
+major events, companies, directories, and people with reach in their
+communities to try a shared format, share what they learn, and help others
+adopt it.
+
+If the problem sounds familiar, bring it to your team or community. Use
+examples from your own work and feel free to adapt these slides. If you know
+someone who could try publishing or reading a feed, an introduction would
+help too."
 
 CLOSE ON THE ROOM, NOT THE SPEC:
 "Even if OTE turns out to be the wrong answer, the question stands: your
@@ -962,7 +976,7 @@ class: px-16
 
 <div class="mt-5 space-y-3 text-base">
 <div>Tell me what OTE <strong>can't</strong> describe yet.</div>
-<div>Introduce it to someone who'd have to implement it.</div>
+<div>Bring the idea to your team or community.</div>
 <div>And tell me whether this belongs at the Foundation.</div>
 </div>
 
