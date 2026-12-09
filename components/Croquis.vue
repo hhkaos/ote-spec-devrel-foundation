@@ -56,7 +56,7 @@
       <rect x="60" y="536" width="370" height="146" rx="10" fill="none" stroke="#285a94" stroke-width="2" opacity=".55" />
       <text x="82" y="566" class="label" style="font-size:18px">Conference websites</text>
       <text x="82" y="594" class="small">One per event. A few publish</text>
-      <text x="82" y="616" class="small">schema.org; most publish nothing</text>
+      <text x="82" y="616" class="small">schema.org or RSS; most publish nothing</text>
       <text x="82" y="638" class="small">a machine can read easily.</text>
       <text x="82" y="665" class="tiny red">What you get: a mailing list and social accounts</text>
     </g>
@@ -64,18 +64,19 @@
     <g v-click="9">
       <rect x="455" y="536" width="370" height="146" rx="10" fill="none" stroke="#237966" stroke-width="2" opacity=".55" />
       <text x="477" y="566" class="label" style="font-size:18px">Directories</text>
-      <text x="477" y="594" class="small">Each with its own rules about what gets in</text>
-      <text x="477" y="620" class="tiny red">Legit, useful, but partial.</text>
-      <text x="477" y="643" class="tiny red">Semi-automated or crowd-sourced</text>
-      <text x="477" y="665" class="tiny red">Most with no API or clear license</text>
+      <text x="477" y="592" class="small">Event listings from multiple organizers.</text>
+      <text x="477" y="615" class="tiny red">Each directory sets its own selection criteria.</text>
+      <text x="477" y="635" class="tiny red">Legit, useful, but partial.</text>
+      <text x="477" y="655" class="tiny red">Getting listed takes time.</text>
+      <text x="477" y="675" class="tiny red">Most with no API or clear license.</text>
     </g>
 
     <g v-click="10">
       <rect x="850" y="536" width="370" height="146" rx="10" fill="none" stroke="#764b87" stroke-width="2" opacity=".55" />
       <text x="872" y="566" class="label" style="font-size:18px">Platforms</text>
-      <text x="872" y="594" class="small">Meetup, Eventbrite, Sessionize,</text>
-      <text x="872" y="616" class="small">Luma. Growing, and mostly</text>
-      <text x="872" y="638" class="small">closed.</text>
+      <text x="872" y="594" class="small">Event listings on Meetup, Eventbrite,</text>
+      <text x="872" y="616" class="small">Sessionize, Luma, and many others.</text>
+      <text x="872" y="643" class="tiny red">More platforms, more silos.</text>
       <text x="872" y="665" class="tiny red">No open API to read the events back out.</text>
     </g>
 

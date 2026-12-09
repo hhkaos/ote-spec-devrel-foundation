@@ -24,7 +24,7 @@ fonts:
 </div>
 <h1 class="ote-wordmark"><span class="hl">O</span>pen<span class="hl">T</span>ech<span class="hl">E</span>vents<span class="ote-spec-word">Specification</span></h1>
 <p class="ote-tagline">The events exist.<br>The people exist.<br>They don't find each other.</p>
-<p class="ote-byline">Raúl Jiménez · Developer Relations Lead, Esri · Community Builders<br>DevRel Foundation · Community Touchpoints</p>
+<p class="ote-byline">Raúl Jiménez Ortega | <a href="https://www.esri.com/en-us/arcgis/products/develop-with-arcgis/overview">DevRel Lead @ Esri</a> <br>DevRel Foundation · Community Touchpoints</p>
 </div>
 <div class="ote-cover-right">
 <div class="ote-panel">
@@ -154,38 +154,76 @@ layout: two-cols
 layoutClass: gap-6
 ---
 
-# That mapping problem
+# Mapping the Problems
 
-<div class="text-sm space-y-3 mt-4">
+<ul class="mapping-context">
+  <li >Since 2024 I lead <strong>Community Builders</strong>,  a meta-community that brings together community leaders running tech communities in Spain.</li>
+  <li v-click="1">We're building an open directory of them: <a href="https://directory.communitybuilders.dev/en/" target="_blank" rel="noopener">directory.communitybuilders.dev</a></li>
+  <li v-click="1">But the directory is a means, not an end. We identify communities to find their <strong>leaders</strong> and invite them to join us and share the main problems and challenges that concern them so we can work together to address them.</li>
+</ul>
 
-<div>Since 2024 I lead <strong>Community Builders</strong> — a meta-community that brings together the people who run tech communities in Spain.</div>
-
-<div>We're building an open directory of them — <a href="https://directory.communitybuilders.dev/en/" target="_blank" rel="noopener">directory.communitybuilders.dev</a></div>
-
+<div v-click="2" class="mapping-challenge" :class="{ 'mapping-emphasis': $clicks >= 4 }">
+  Over the past two years, <strong>most of them</strong> have mentioned that one of the challenges they face is <span v-click="3"><strong class="mapping-key-phrase">reaching new people so they can learn about their events and communities</strong>.</span>
 </div>
 
-<div class="mt-5 text-sm border-l-4 border-[#2b5bd7] pl-3">
-But the directory is the means, not the goal. We map communities to find their <strong>leaders</strong> — and get them in one room to work on what they all run into: getting their events seen, and building relationships with companies like ours that are worth both sides' time.
-</div>
-
-<div v-click class="mt-5 text-sm ote-warn">
+<div v-click="4" class="mt-4 text-sm ote-warn">
 Spain is one mid-sized country. Now multiply this by every country on the call.
 </div>
 
 ::right::
 
 <div class="mt-6">
-<div class="ote-shot">
-<img src="/cb-directory.png" alt="Tech Communities in Spain — map of 346 in-person and hybrid communities" />
+<div class="ote-shot" v-click="1"><a href="https://directory.communitybuilders.dev/en/" target="_blank" rel="noopener">
+<img src="/cb-directory.png" alt="Tech Communities in Spain — map of 346 in-person and hybrid communities" /></a>
 </div>
-<div class="mt-3 text-xs ote-faint text-center leading-relaxed">
-Spain alone: <strong>~70</strong> major conferences a year<br>and <strong>200+</strong> meetups a month
+<div v-click="4" class="mapping-events mapping-emphasis">
+  <div>Spain alone:</div>
+  <div class="mapping-event-counts">
+    <span><strong>~70</strong> major conferences a year</span>
+    <span><strong>+</strong><br></span>
+    <span><strong>200+</strong> meetups a month</span>
+  </div>
 </div>
 </div>
 
 <style>
+.mapping-context {
+  margin: 0.9rem 0;
+  padding-left: 1.15rem;
+  color: var(--ote-ink-soft);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.mapping-context li + li { margin-top: 0.55rem; }
+.mapping-context li::marker { color: var(--ote-accent); }
+.mapping-challenge, .mapping-events {
+  border: 1px solid var(--ote-line);
+  border-radius: var(--ote-radius);
+  padding: 0.55rem 0.8rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+.mapping-events { margin-top: 0.75rem; text-align: center; }
+.mapping-event-counts {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 0.5rem;
+}
+.mapping-event-counts strong {
+  display: block;
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+.mapping-emphasis {
+  background-color: var(--ote-accent-soft);
+  border-color: var(--ote-accent);
+}
+.mapping-emphasis .mapping-key-phrase,
+.mapping-emphasis .mapping-event-counts strong { color: var(--ote-accent-ink); }
 .ote-shot {
-max-height: 420px;
+max-height: 340px;
 overflow: hidden;
 -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
 mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
@@ -251,8 +289,12 @@ CLICK 7 — Where it actually lives. These three sources coexist every day.
 CLICK 8 — Conference websites. One per event. A few publish schema.org.
 Most offer a mailing list and a social account to follow per conference.
 
-CLICK 9 — Directories. Each has its own rules about what gets in. Useful,
-partial, and never the same slice twice.
+CLICK 9 — Directories. Some ask you to fill out a web form, open a GitHub
+issue, or send an email. The required fields vary. Some directories scrape
+event listings, so first the organizer has to figure out whether their
+events are already listed and how to get them included if they aren't.
+Doing that across directories takes time, and it's often hard to tell
+how many people a listing will reach or whether the effort is worthwhile.
 
 CLICK 10 — Platforms like Meetup, Eventbrite, Sessionize and Luma are growing.
 They are mostly closed, with no open API to read the events back out.
@@ -329,21 +371,21 @@ class: px-16
 
 <div class="grid grid-cols-2 gap-6 mt-10 text-sm">
 
-<div class="ote-card p-5">
-<div class="text-xs uppercase tracking-wide ote-accent mb-2">Interoperability</div>
+<div class="ote-card p-5" v-click="1">
+<div class="text-xs uppercase tracking-wide ote-accent mb-2" >Interoperability</div>
 <div class="text-base font-semibold mb-2">The same event, described the same way, wherever it was published.</div>
-<div class="opacity-70">Right now every site, platform and directory invents its own shape — so nothing can be merged, compared or deduplicated without a human in the loop.</div>
+<div class="opacity-70">Right now every site, platform and directory invents its own shape/vocabulary. So nothing can be merged, compared or deduplicated without a human in the loop.</div>
 </div>
 
-<div class="ote-card p-5">
+<div class="ote-card p-5" v-click="2">
 <div class="text-xs uppercase tracking-wide ote-warn mb-2">Access</div>
-<div class="text-base font-semibold mb-2">And reachable without scraping anyone.</div>
+<div class="text-base font-semibold mb-2">Reachable without scraping anyone.</div>
 <div class="opacity-70">schema.org already gives a rich vocabulary. It doesn't give you something to subscribe to — so you still parse HTML, and you still break when the page changes.</div>
 </div>
 
 </div>
 
-<div v-click class="mt-9 text-xl text-center">
+<div v-click="3" class="mt-9 text-xl text-center">
 Scraping is a tax paid by <strong>everyone</strong> who wants to build something with this.
 </div>
 
