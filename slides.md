@@ -447,39 +447,39 @@ class: px-14
 
 <div class="grid grid-cols-3 gap-4 text-sm">
 
-<div class="ote-card p-4">
+<div class="ote-card p-4" v-click="1">
 <div class="font-semibold mb-1">Attendees</div>
-<div class="opacity-70">find the events they would actually have gone to</div>
+<div class="opacity-70">Discover more events that match your interests. Choose the tools that work best for you.</div>
 </div>
 
-<div class="ote-card p-4">
+<div class="ote-card p-4" v-click="2">
 <div class="font-semibold mb-1">Organizers</div>
-<div class="opacity-70">publish once, get carried everywhere, stop retyping</div>
+<div class="opacity-70">Publish once and reach more people through directories and calendars. Update event details at the source.</div>
 </div>
 
-<div class="ote-card p-4">
+<div class="ote-card p-4" v-click="3">
 <div class="font-semibold mb-1">Speakers</div>
-<div class="opacity-70">see CFPs while they are still open — and which cover travel</div>
+<div class="opacity-70">Find conferences and communities where your talk fits. Check CFP deadlines and what support speakers can expect.</div>
 </div>
 
-<div class="ote-card p-4">
+<div class="ote-card p-4" v-click="4">
 <div class="font-semibold mb-1">Sponsors</div>
-<div class="opacity-70">judge fit without a round of emails to find out the basics</div>
+<div class="opacity-70">Discover communities that align with your goals. Compare event topics, locations, and formats before reaching out.</div>
 </div>
 
-<div class="ote-card p-4 !border-[#2b5bd7]">
-<div class="font-semibold mb-1 ote-accent">Directories</div>
-<div class="opacity-70">ingestion stops being scraping — and their own listings travel further</div>
+<div class="p-4 !border-[#2b5bd7]" v-click="5">
+<div class="font-semibold mb-1 ">Directories and developers</div>
+<div class="opacity-70">Import events and build tools with a shared format. Publish curated feeds that others can reuse.</div>
 </div>
 
-<div class="ote-card p-4 !border-[#2b5bd7]">
-<div class="font-semibold mb-1 ote-accent">Platforms</div>
-<div class="opacity-70">become part of a wider ecosystem instead of a place data goes to sit</div>
+<div class="p-4 !border-[#2b5bd7]"  v-click="6">
+<div class="font-semibold mb-1 ">Platforms</div>
+<div class="opacity-70">Offer an open feed export that other tools can read. Help your organizers reach new audiences through directories and calendars.</div>
 </div>
 
 </div>
 
-<div v-click class="mt-7 text-lg text-center">
+<div class="mt-7 text-lg text-center" v-click="7">
 So the answer isn't another directory. It's a <strong>format</strong> everyone can speak.
 </div>
 
@@ -489,6 +489,9 @@ So the answer isn't another directory. It's a <strong>format</strong> everyone c
 The old version of this slide said "we don't need more directories", which
 is true but lands as a complaint. This says the same thing by showing that
 nobody in the chain has to give anything up.
+
+For Speakers, name travel and accommodation coverage as examples. The CFP
+page may also describe whether the organizers offer mentoring.
 
 SPEND YOUR TIME ON THE LAST TWO BOXES. Everyone in this room knows, runs or
 depends on a directory or a platform, and they are the ones who will wonder

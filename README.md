@@ -42,7 +42,7 @@ blue onto it would flatten that.
 | Cover | the events exist, the people exist, they don't find each other |
 | 5 | nobody did anything wrong — they still never met |
 | 6 | no shortage of information: what's missing is interoperability **and** access |
-| 7 | nobody has to lose — the answer is a format, not another directory |
+| 7 | a shared format helps events reach more people through existing channels |
 | 12 | organizers publish · platforms export · directories accept feeds **and publish one** |
 | 12 | tell us what's missing · make the introduction |
 
@@ -77,7 +77,7 @@ npm run export:notes # speaker notes as PDF
 | 4 | Croquis: how we find out about events | ~2m | 11 clicks |
 | 5 | Where event information gets lost | ~2.5–3m | **The centrepiece.** 6 clicks. Click 2 is the cuttable one |
 | 6 | **Thesis**: interoperability *and* access | 45s | 1 click |
-| 7 | Nobody has to lose for this to work | 50s | Mutual benefit. 1 click. Dwell on Directories + Platforms |
+| 7 | Nobody has to lose for this to work | 50s | Mutual benefit. 7 clicks. Dwell on Directories and developers + Platforms |
 | 8 | What OpenTechEvents is | ~2m | 3 clicks, the example grows |
 | 9 | The loop already closes | ~2m | 3 clicks. Click 3 is the direct-read path |
 | 10 | It runs today | 75s | **LIVE DEMO SLOT** — eventos.wiki, 3 URLs |
