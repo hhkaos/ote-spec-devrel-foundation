@@ -162,8 +162,10 @@ layoutClass: gap-6
   <li v-click="1">But the directory is a means, not an end. We identify communities to find their <strong>leaders</strong> and invite them to join us and share the main problems and challenges that concern them so we can work together to address them.</li>
 </ul>
 
-<div v-click="2" class="mapping-challenge" :class="{ 'mapping-emphasis': $clicks >= 4 }">
-  Over the past two years, <strong>most of them</strong> have mentioned that one of the challenges they face is <span v-click="3"><strong class="mapping-key-phrase">reaching new people so they can learn about their events and communities</strong>.</span>
+<div v-click="2">
+  <div class="mapping-challenge" :class="{ 'mapping-emphasis': $clicks >= 4 }">
+    Over the past two years, <strong>most of them</strong> have mentioned that one of the challenges they face is <span v-click="3"><strong class="mapping-key-phrase">reaching new people so they can learn about their events and communities</strong>.</span>
+  </div>
 </div>
 
 <div v-click="4" class="mt-4 text-sm ote-warn">
@@ -367,34 +369,34 @@ class: px-16
 
 # There is no shortage of information about events.
 
-<div class="text-3xl font-semibold mt-3">It needs to be easier to <span class="ote-accent">share, reuse, and update</span>.</div>
+<div class="text-3xl font-semibold mt-3">It needs to be easier to <span class="ote-accent">share, find, reuse, and update</span>.</div>
 
 <div class="grid grid-cols-2 gap-6 mt-10 text-sm">
 
 <div class="ote-card p-5" v-click="1">
-<div class="text-xs uppercase tracking-wide ote-accent mb-2" >Interoperability</div>
-<div class="text-base font-semibold mb-2">Event details that anyone can reuse.</div>
+<div class="text-xs uppercase tracking-wide ote-warn mb-2">Access &amp; Collaboration</div>
+<div class="text-base font-semibold mb-2">Easy to fetch, with clear terms for reuse.</div>
 <ul class="opacity-70 space-y-1 list-disc list-outside pl-4">
-<li>Schema.org gives events a common vocabulary. Details like speaker travel support need more specific fields.</li>
-<li>A 1:1 mapping lets directories import shared fields directly.</li>
-<li>Shared identifiers help directories spot duplicates across sources.</li>
+<li>A <strong>stable feed and update timestamps</strong> help directories keep listings current.</li>
+<li>An <strong>explicit data license</strong> clarifies permitted uses.</li>
+<li>A <strong>feedback destination</strong> tells readers where to report errors or improvements to the publisher.</li>
 </ul>
 </div>
 
 <div class="ote-card p-5" v-click="2">
-<div class="text-xs uppercase tracking-wide ote-warn mb-2">Access &amp; Collaboration</div>
-<div class="text-base font-semibold mb-2">Easy to fetch, with clear terms for reuse.</div>
+<div class="text-xs uppercase tracking-wide ote-accent mb-2" >Interoperability</div>
+<div class="text-base font-semibold mb-2">Event details that anyone can reuse.</div>
 <ul class="opacity-70 space-y-1 list-disc list-outside pl-4">
-<li>A stable feed and update timestamps help directories keep listings current.</li>
-<li>An explicit data license clarifies permitted uses.</li>
-<li>A correction link tells readers where to report errors or improvements to the publisher.</li>
+<li>Schema.org gives events a common vocabulary. Details like speaker travel support need <strong>more specific fields</strong>.</li>
+<li>1:1 mappings -> apps <strong>import shared fields directly</strong>.</li>
+<li>Shared IDs to spot <strong>duplicates across sources</strong>.</li>
 </ul>
 </div>
 
 </div>
 
 <div v-click="3" class="mt-9 text-xl text-center">
-A venue change should reach <strong>every directory</strong> that picked up the event.
+A venue change should reach <strong>every user, app, and directory</strong> that picked up the event.
 </div>
 
 <!--
@@ -463,21 +465,21 @@ class: px-14
 </div>
 
 <div class="ote-card p-4" v-click="4">
-<div class="font-semibold mb-1">Sponsors</div>
-<div class="opacity-70">Discover communities that align with your goals. Compare event topics, locations, and formats before reaching out.</div>
-</div>
-
-<div class="p-4 !border-[#2b5bd7]" v-click="5">
 <div class="font-semibold mb-1 ">Directories and developers</div>
 <div class="opacity-70">Import events and build tools with a shared format. Publish curated feeds that others can reuse.</div>
 </div>
 
-<div class="p-4 !border-[#2b5bd7]"  v-click="6">
+<div class="ote-card p-4"  v-click="5">
 <div class="font-semibold mb-1 ">Platforms</div>
 <div class="opacity-70">Offer an open feed export that other tools can read. Help your organizers reach new audiences through directories and calendars.</div>
 </div>
 
+<div class="ote-card p-4" v-click="6">
+<div class="font-semibold mb-1">Sponsors</div>
+<div class="opacity-70">Discover communities that align with your goals. Compare event topics, locations, and formats before reaching out.</div>
 </div>
+</div>
+
 
 <div class="mt-7 text-lg text-center" v-click="7">
 So the answer isn't another directory. It's a <strong>format</strong> everyone can speak.
@@ -750,8 +752,7 @@ class: px-14
 <div class="text-xs uppercase tracking-wide ote-warn mb-2">Platforms</div>
 <div class="font-semibold text-base mb-2">Add an export</div>
 <ul class="opacity-75 space-y-1 list-disc list-inside">
-<li>Meetup · Luma · Eventbrite · Sessionize · pretix</li>
-<li>One checkbox</li>
+<li>Meetup · Luma · Eventbrite · Sessionize · bevy · etc</li>
 <li>Thousands of organizers, none of them writing JSON</li>
 <li class="ote-warn font-semibold">The biggest single unlock</li>
 </ul>
@@ -761,7 +762,7 @@ class: px-14
 <div class="text-xs uppercase tracking-wide ote-ok mb-2">Directories</div>
 <div class="font-semibold text-base mb-2">Accept feeds. Publish one.</div>
 <ul class="opacity-75 space-y-1 list-disc list-inside">
-<li>Take a feed URL, not a form</li>
+<li>Support an OTE feed URL</li>
 <li>Stays in sync on its own</li>
 <li>Then publish your own</li>
 <li>And read each other's</li>
@@ -779,7 +780,7 @@ class: px-14
 
 <div v-click="5" class="ote-card p-4 !border-[#b06d00]">
 <div class="font-semibold mb-1 ote-warn">Open question</div>
-<div class="opacity-75">What those platforms hold is thinner than OTE — no CFP, no eligibility, no licence, no translations. <strong>How does the organizer top up an imported event?</strong> Viable, not built. That is a real gap, and it's on the list.</div>
+<div class="opacity-75">What those platforms hold is thinner than OTE (e.g: no CFP, no eligibility, no licence, no translations). <strong>How does the organizer top up an imported event?</strong> Viable, not built. That is a real gap, and it's on the list.</div>
 </div>
 
 </div>
