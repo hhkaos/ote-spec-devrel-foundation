@@ -32,9 +32,9 @@
       <path d="M802 114L875 112 880 350 800 350Z" fill="#edb36d" opacity=".22" />
       <path class="ink blue thick" d="M795 137Q815 170 826 260T863 316Q904 314 934 268T1022 190Q1085 163 1154 154" />
       <path class="ink green" style="stroke-width:3.6" d="M430 332Q669 325 792 323Q811 321 824 269T863 215Q899 255 935 269T1138 277" />
-      <path class="ink purple" stroke-dasharray="7 7" d="M851 338Q906 339 948 320T1138 315" />
-      <text x="813" y="137" class="label red">COVID</text>
-      <text x="560" y="300" class="tiny red">Cancellations and postponements</text>
+      <path class="ink purple" stroke-dasharray="7 7" d="M650 342Q770 341 851 339Q906 338 948 327T1138 315" />
+      <text x="820" y="137" class="label red">COVID</text>
+      <text x="820" y="159" class="tiny red"><tspan x="820">Cancellations and</tspan><tspan x="820" dy="18">postponements</tspan></text>
       <text x="1148" y="142" class="small" style="fill:#285a94">In person</text>
       <text x="1148" y="283" class="small" style="fill:#237966">Online</text>
       <text x="1148" y="320" class="small" style="fill:#764b87">Hybrid</text>

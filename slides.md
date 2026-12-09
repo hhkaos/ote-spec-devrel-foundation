@@ -271,8 +271,9 @@ class: '!p-0 croquis-slide'
 CLICK 0 — Since the early 2000s: local groups, then more meetups and more
 conferences. Growth and diversification.
 
-CLICK 1 — COVID. Cancellations, then a fast move online. What came out the
-other side is three formats living side by side: in person, online, hybrid.
+CLICK 1 — COVID. Cancellations and postponements, then a fast move online.
+Hybrid events already existed. As in-person events returned, all three
+formats continued side by side: in person, online, and hybrid.
 Nothing collapsed back.
 
 CLICK 2 — The standards already exist.
