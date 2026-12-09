@@ -74,7 +74,7 @@ npm run export:notes # speaker notes as PDF
 | 1 | Title | 15s | Open with the "come break it" line in the notes |
 | 2 | Where I'm coming from | 45s | The journey timeline. Scenery — do not walk it |
 | 3 | That mapping problem | 60s | Community Builders + the directory. 1 click |
-| 4 | Croquis: how we find out about events | ~2m | 3 clicks |
+| 4 | Croquis: how we find out about events | ~2m | 11 clicks |
 | 5 | Where event information gets lost | ~2.5–3m | **The centrepiece.** 6 clicks. Click 2 is the cuttable one |
 | 6 | **Thesis**: interoperability *and* access | 45s | 1 click |
 | 7 | Nobody has to lose for this to work | 50s | Mutual benefit. 1 click. Dwell on Directories + Platforms |

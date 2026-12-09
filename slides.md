@@ -226,7 +226,7 @@ class: '!p-0 croquis-slide'
 </style>
 
 <!--
-~2 MINUTES. Four clicks. Keep moving.
+~2 MINUTES. 11 clicks. Keep moving.
 
 CLICK 0 — Since the early 2000s: local groups, then more meetups and more
 conferences. Growth and diversification.
@@ -235,23 +235,29 @@ CLICK 1 — COVID. Cancellations, then a fast move online. What came out the
 other side is three formats living side by side: in person, online, hybrid.
 Nothing collapsed back.
 
-CLICK 2 — Two things, and the order matters. First: the standards already
-exist. iCalendar lets you subscribe to dates. RSS carries updates.
-Schema.org is what search engines — and directory scrapers — read. Each
-solves a different piece, none of them describes a community's events on
-its own, and adoption is patchy.
+CLICK 2 — The standards already exist.
 
-Then where it actually lives. Say out loud that this is NOT a sequence —
-all three at once, every day:
- · Conference websites. One per event. A few publish schema.org; most
-   publish nothing a machine can read. What they offer you instead is a
-   mailing list and a social account to follow — per conference.
- · Directories. Each with its own rules about what gets in. Useful,
-   partial, and never the same slice twice.
- · Platforms — Meetup, Eventbrite, Sessionize, Luma. Growing, and mostly
-   closed: no open API to read the events back out.
+CLICK 3 — iCalendar lets you subscribe to dates.
 
-CLICK 3 — the question. Let it sit for a beat before you answer it:
+CLICK 4 — RSS carries updates.
+
+CLICK 5 — Schema.org is what search engines and directory scrapers read.
+
+CLICK 6 — Each solves a different piece, none of them describes a
+community's events on its own, and adoption is patchy.
+
+CLICK 7 — Where it actually lives. These three sources coexist every day.
+
+CLICK 8 — Conference websites. One per event. A few publish schema.org.
+Most offer a mailing list and a social account to follow per conference.
+
+CLICK 9 — Directories. Each has its own rules about what gets in. Useful,
+partial, and never the same slice twice.
+
+CLICK 10 — Platforms like Meetup, Eventbrite, Sessionize and Luma are growing.
+They are mostly closed, with no open API to read the events back out.
+
+CLICK 11 — the question. Let it sit for a beat before you answer it:
 who has time to find, evaluate and subscribe to all of that, for every
 conference they might care about? Nobody does. The information is out
 there; the experience is broken.

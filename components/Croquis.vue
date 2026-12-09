@@ -28,7 +28,7 @@
     <text x="430" y="152" class="label">More meetups, more conferences</text>
 
     <!-- step 2: covid and formats -->
-    <g v-click>
+    <g v-click="1">
       <path d="M802 114L875 112 880 350 800 350Z" fill="#edb36d" opacity=".22" />
       <path class="ink blue thick" d="M795 137Q815 170 826 260T863 316Q904 314 934 268T1022 190Q1085 163 1154 154" />
       <path class="ink green" style="stroke-width:3.6" d="M430 332Q669 325 792 323Q811 321 824 269T863 215Q899 255 935 269T1138 277" />
@@ -41,46 +41,46 @@
     </g>
 
     <!-- step 3: the standards, then where it actually lives -->
-    <g v-click>
-      <text x="61" y="418" class="small bold">HOW THE INFORMATION TRAVELS — the standards already exist</text>
-      <text x="61" y="447" class="small"><tspan class="bold">iCalendar</tspan> · dates you can subscribe to</text>
-      <text x="470" y="447" class="small"><tspan class="bold">RSS</tspan> · updates as they happen</text>
-      <text x="800" y="447" class="small"><tspan class="bold">Schema.org</tspan> · what search engines and scrapers read</text>
-      <text x="61" y="472" class="tiny muted">Each solves a different piece. None of them describes a community's events on its own — and adoption is patchy.</text>
+    <text v-click="2" x="61" y="418" class="small bold">HOW THE INFORMATION TRAVELS —  standards already exist</text>
+    <text v-click="3" x="61" y="447" class="small"><tspan class="bold">iCalendar</tspan> · dates you can subscribe to</text>
+    <text v-click="4" x="470" y="447" class="small"><tspan class="bold">RSS</tspan> · updates as they happen</text>
+    <text v-click="5" x="800" y="447" class="small"><tspan class="bold">Schema.org</tspan> · what search engines and scrapers read</text>
+    <text v-click="6" x="61" y="472" class="tiny muted">Each solves a different piece.</text>
+
+    <g v-click="7">
       <path class="ink" opacity=".4" d="M59 492Q390 489 622 493T1222 491" />
+      <text x="61" y="522" class="small bold">WHERE IT ACTUALLY LIVES</text>
+    </g>
 
-      <text x="61" y="522" class="small bold">WHERE IT ACTUALLY LIVES <tspan class="tiny">— not a sequence. All of it, at once.</tspan></text>
+    <g v-click="8">
+      <rect x="60" y="536" width="370" height="146" rx="10" fill="none" stroke="#285a94" stroke-width="2" opacity=".55" />
+      <text x="82" y="566" class="label" style="font-size:18px">Conference websites</text>
+      <text x="82" y="594" class="small">One per event. A few publish</text>
+      <text x="82" y="616" class="small">schema.org; most publish nothing</text>
+      <text x="82" y="638" class="small">a machine can read easily.</text>
+      <text x="82" y="665" class="tiny red">What you get: a mailing list and social accounts</text>
+    </g>
 
-      <g>
-        <rect x="60" y="536" width="370" height="146" rx="10" fill="none" stroke="#285a94" stroke-width="2" opacity=".55" />
-        <text x="82" y="566" class="label" style="font-size:18px">Conference websites</text>
-        <text x="82" y="594" class="small">One per event. A few publish</text>
-        <text x="82" y="616" class="small">schema.org; most publish nothing</text>
-        <text x="82" y="638" class="small">a machine can read.</text>
-        <text x="82" y="665" class="tiny red">What you get instead: a mailing list and a social account.</text>
-      </g>
+    <g v-click="9">
+      <rect x="455" y="536" width="370" height="146" rx="10" fill="none" stroke="#237966" stroke-width="2" opacity=".55" />
+      <text x="477" y="566" class="label" style="font-size:18px">Directories</text>
+      <text x="477" y="594" class="small">Each with its own rules about what gets in</text>
+      <text x="477" y="620" class="tiny red">Legit, useful, but partial.</text>
+      <text x="477" y="643" class="tiny red">Semi-automated or crowd-sourced</text>
+      <text x="477" y="665" class="tiny red">Most with no API or clear license</text>
+    </g>
 
-      <g>
-        <rect x="455" y="536" width="370" height="146" rx="10" fill="none" stroke="#237966" stroke-width="2" opacity=".55" />
-        <text x="477" y="566" class="label" style="font-size:18px">Directories</text>
-        <text x="477" y="594" class="small">Each with its own rules about</text>
-        <text x="477" y="616" class="small">what gets listed and what</text>
-        <text x="477" y="638" class="small">doesn't.</text>
-        <text x="477" y="665" class="tiny red">Useful, partial, never the same slice.</text>
-      </g>
-
-      <g>
-        <rect x="850" y="536" width="370" height="146" rx="10" fill="none" stroke="#764b87" stroke-width="2" opacity=".55" />
-        <text x="872" y="566" class="label" style="font-size:18px">Platforms</text>
-        <text x="872" y="594" class="small">Meetup, Eventbrite, Sessionize,</text>
-        <text x="872" y="616" class="small">Luma. Growing, and mostly</text>
-        <text x="872" y="638" class="small">closed.</text>
-        <text x="872" y="665" class="tiny red">No open API to read the events back out.</text>
-      </g>
+    <g v-click="10">
+      <rect x="850" y="536" width="370" height="146" rx="10" fill="none" stroke="#764b87" stroke-width="2" opacity=".55" />
+      <text x="872" y="566" class="label" style="font-size:18px">Platforms</text>
+      <text x="872" y="594" class="small">Meetup, Eventbrite, Sessionize,</text>
+      <text x="872" y="616" class="small">Luma. Growing, and mostly</text>
+      <text x="872" y="638" class="small">closed.</text>
+      <text x="872" y="665" class="tiny red">No open API to read the events back out.</text>
     </g>
 
     <!-- step 4: the question -->
-    <g v-click>
+    <g v-click="11">
       <path d="M51 706Q412 701 598 706T1227 703L1230 812Q915 817 631 812T51 815Z" fill="#fff3d4" stroke="#9d391c" stroke-width="2.4" />
       <text x="72" y="752" class="label red">Who has time to find, evaluate and subscribe to all of this —</text>
       <text x="72" y="784" class="label red">for every conference they might care about?</text>
