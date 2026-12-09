@@ -1,5 +1,5 @@
 <template>
-<svg viewBox="0 0 1180 560" class="loop" role="img" aria-label="One feed, three generated formats, and consumers who can also read the feed directly">
+<svg viewBox="0 0 1180 560" class="loop" role="img" aria-label="The organizer controls what goes into one feed, hosted on their own or a platform's domain. Consumers can use three generated formats or read the feed directly.">
 <defs>
 <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0 0 10 5 0 10z" fill="currentColor" />
@@ -17,9 +17,11 @@
 <g>
 <path class="edge" d="M226 235H330" marker-end="url(#ar)" />
 <rect x="340" y="175" width="190" height="120" rx="10" class="box feed" />
-<text x="435" y="212" class="h">events.json</text>
-<text x="435" y="240" class="s mono">OTE feed</text>
-<text x="435" y="266" class="s">at your own URL</text>
+<text x="435" y="199" class="h">events.json</text>
+<text x="435" y="223" class="s mono">OTE feed</text>
+<text x="435" y="247" class="s">Organizer controls</text>
+<text x="435" y="265" class="s">what gets published</text>
+<text x="435" y="283" class="dim">Own or platform domain</text>
 <text x="370" y="332" class="s dim">written once</text>
 </g>
 
@@ -54,7 +56,7 @@
 <!-- 3 · or skip the exports entirely -->
 <g v-click="3">
 <path class="direct" d="M470 303Q470 470 740 476T1046 338" marker-end="url(#ar)" />
-<text x="740" y="516" class="s direct-label">…or read the OTE feed itself. Nothing new to install, either end.</text>
+<text x="740" y="516" class="s direct-label">…or read the OTE feed directly with a compatible tool.</text>
 </g>
 </svg>
 </template>

@@ -79,7 +79,7 @@ npm run export:notes # speaker notes as PDF
 | 6 | **Thesis**: interoperability *and* access | 45s | 1 click |
 | 7 | Nobody has to lose for this to work | 50s | Mutual benefit. 7 clicks. Dwell on Directories and developers + Platforms |
 | 8 | What OpenTechEvents is | ~2m | 3 clicks, the example grows |
-| 9 | The loop already closes | ~2m | 3 clicks. Click 3 is the direct-read path |
+| 9 | Publish once. Use the tools you prefer. | ~2m | 3 clicks. Click 3 is the direct-read path |
 | 10 | It runs today | 75s | **LIVE DEMO SLOT** — eventos.wiki, 3 URLs |
 | 11 | What it would take | 75s | 5 clicks. Platforms = biggest unlock, **not** a blocker — the eventos.wiki bridge |
 | 12 | What I want from this room | 90s | Could the Foundation convene people across regions, and should it help drive and steward an effort like this? |

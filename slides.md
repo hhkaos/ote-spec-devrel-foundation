@@ -619,15 +619,16 @@ has the short version.
 layout: default
 ---
 
-# The loop already closes
+# Publish once. Use the tools you prefer.
 
 <LoopDiagram />
 
 <!--
 ~2 MINUTES. 3 clicks.
 
-BASE — Ana writes one feed, at her own URL. That is the whole act of
-publishing.
+BASE — Ana publishes one feed and decides what goes in it. The feed can
+live on her domain or on a platform she uses. Ana is the authority on her
+event details wherever the feed is hosted.
 
 CLICK 1 — iCalendar, RSS and schema.org are GENERATED from it, not retyped.
 This is the sentence to land: she never had to choose between standards.
@@ -638,15 +639,17 @@ Lucia the attendee, Omar the speaker, Hana the sponsor, Priya's directory,
 plus bots, newsletters, search, and a widget on Ana's own site. Then the
 part that matters most to them: they consume it IN THE TOOLS THEY ALREADY
 USE. Lucia subscribes in her calendar app. Omar reads RSS. Google reads the
-JSON-LD. Nobody downloads anything, nobody signs up for anything.
+JSON-LD. They can use the generated formats with tools that already support
+them.
 
-CLICK 3 — and anything that wants the richer data can skip the exports and
-read the OTE feed itself. Priya's directory does that. So does a bot. The
-exports are a courtesy to tools that already exist; the feed is for tools
-that want everything.
+CLICK 3 — tools that support OTE can read the feed directly to use the
+richer event data. Priya's directory does that. So does a bot. If your
+current tool reads only the exports, you may need to use or install a
+compatible tool to access fields available only in the OTE feed.
 
-SAY IT PLAINLY: adopting OTE costs the consumer side nothing. That is the
-difference between a format and a platform.
+People can start with the calendar, reader, or directory they already use.
+Over time, they'll see whether a new tool helps them enough to add it or
+switch. Different people may make different choices.
 
 (The "a directory can also publish its own feed" idea used to live here. It
 is now on "What it would take", where it belongs — it is an ask, not a
@@ -1039,7 +1042,7 @@ class: px-14
 
 <div>
 <div class="font-semibold text-sm mb-1">…ActivityPub / Mobilizon?</div>
-<div class="opacity-70">Those ask you to join a network. OTE is a file at your own URL — zero infrastructure, and perfectly happy to be fed into those networks by someone else.</div>
+<div class="opacity-70">Those ask you to join a network. An OTE feed can live on your domain or a platform's, with the organizer deciding what to publish. A hosted feed needs no infrastructure of your own, and others can share it through those networks.</div>
 </div>
 
 <div>
@@ -1074,7 +1077,7 @@ class: px-14
 
 <div>
 <div class="font-semibold text-sm mb-1">Why should I trust this will last?</div>
-<div class="opacity-70">You shouldn’t, yet. It’s a static file under an open licence at a URL you control — the worst case is you’re left with a well-structured JSON file.</div>
+<div class="opacity-70">You shouldn’t, yet. It’s a static file under an open licence that you can publish on your own domain or a platform's. You decide what goes into it, and you still have a well-structured JSON file.</div>
 </div>
 
 <div>
